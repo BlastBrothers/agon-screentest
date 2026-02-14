@@ -24,6 +24,7 @@ int main(void)
 	//central loop
 	while (true) {
 		mode_index = prompt_for_mode_index();
+		if (mode_index == 255) return 0;
 		screen_mode = mode_index_to_screen_mode(mode_index);
 		vdp_mode(screen_mode);
 
@@ -132,15 +133,22 @@ int8_t prompt_for_mode_index()
 	printf("  9: 1024x768 60hz (modes 18/19)\n");
 	printf("  \n");
 
-	char c = inchar();
+	char c;
 
-	c -= 48; //ascii number to int
-	
-	if (c > 0 && c <= 9) {
-		return c;
-	} else {
-		return prompt_for_mode_index();
+	while (true) {
+		c = inchar();
+
+		if (c == 27) {//Esc
+			return 255;
+		}
+
+		c -= 48; //ascii number to int
+
+		if (c > 0 && c <= 9) {
+			return c;
+		}
 	}
+	
 }
 
 int8_t mode_index_to_screen_mode(int8_t index) {
