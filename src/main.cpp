@@ -28,10 +28,10 @@ int main(void)
 		vdp_mode(screen_mode);
 
 		//set up color palette (black, white, red, green)
-		vdp_define_colour(0, 0b00000000, 0, 0, 0);
-		vdp_define_colour(1, 0b00111111, 0, 0, 0);
-		vdp_define_colour(2, 0b00110000, 0, 0, 0);
-		vdp_define_colour(3, 0b00001100, 0, 0, 0);
+		vdp_define_colour(0, 255, 0b00000000, 0b00000000, 0b00000000);
+		vdp_define_colour(1, 255, 0b11000000, 0b11000000, 0b11000000);
+		vdp_define_colour(2, 255, 0b11000000, 0b00000000, 0b00000000);
+		vdp_define_colour(3, 255, 0b00000000, 0b11000000, 0b00000000);
 
 		//figure out the dimensions of the squares, taking into account aspect ratio so they stay square on a 4:3 monitor
 		uint16_t squarewidth;
@@ -39,23 +39,31 @@ int main(void)
 		switch (mode_index) {
 			case 1: //320x200
 				squarewidth = 32;
+				squareheight = 25;
+				break;
+			case 2: //320x240
+				squarewidth = 20;
 				squareheight = 20;
 				break;
 			case 4: //640x240
-				squarewidth = 40;
-				squareheight = 15;
+				squarewidth = 32;
+				squareheight = 16;
 				break;
 			case 5: //640x256
-				squarewidth = 20;
-				squareheight = 8;
+				squarewidth = 32;
+				squareheight = 16;
 				break;
 			case 7: //640x512
-				squarewidth = 20;
-				squareheight = 16;
+				squarewidth = 32;
+				squareheight = 32;
+				break;
+			case 8: //800x600
+				squarewidth = 24;
+				squareheight = 24;
 				break;
 			default:
-				squarewidth = 16;
-				squareheight = 16;
+				squarewidth = 32;
+				squareheight = 32;
 		}
 
 		vdp_get_scr_dims(true);
@@ -84,8 +92,16 @@ int main(void)
 		vdp_set_graphics_fg_colour(0, 3); //green
 		vdp_rectangle(0, 0, scrWidth - 1, scrHeight - 1);
 
-		vdp_cursor_tab(3, 3);
-		printf("(%dx%d)\n", scrWidth, scrHeight);
+		vdp_set_text_colour(1); //white
+		vdp_cursor_tab(2, 2);
+		printf("%dx%d, %dx%d grid", scrWidth, scrHeight, squarewidth, squareheight);
+
+		vdp_cursor_tab(2, 3);
+		printf("Space: change");
+
+		vdp_cursor_tab(2, 4);
+		printf("Esc: exit\n");
+
 		vdp_cursor_enable(false);
 
 		while (true)
@@ -114,14 +130,15 @@ int8_t prompt_for_mode_index()
 	printf("  7:  640x512 60hz (modes 24/25/26)\n");
 	printf("  8:  800x600 60hz (modes 16/17)\n");
 	printf("  9: 1024x768 60hz (modes 18/19)\n");
+	printf("  \n");
+
 	char c = inchar();
 
 	c -= 48; //ascii number to int
 	
 	if (c > 0 && c <= 9) {
 		return c;
-	} else
-	{
+	} else {
 		return prompt_for_mode_index();
 	}
 }

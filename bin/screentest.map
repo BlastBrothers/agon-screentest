@@ -16,6 +16,8 @@ Archive member included to satisfy reference by file (symbol)
                               obj/main.o (_vdp_cursor_tab)
 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
                               obj/main.o (_vdp_define_colour)
+/home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_text_colour.o)
+                              obj/main.o (_vdp_set_text_colour)
 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
                               /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o) (_vdp_move_to)
 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
@@ -144,160 +146,162 @@ Linker script and memory map
                 0x0004018a                _parse_option
                 0x0004018a                _parse_params
 
-.text           0x000401d4     0x1f51
+.text           0x000401d4     0x1fc9
  *(.text)
- .text          0x000401d4      0x362 obj/main.o
+ .text          0x000401d4      0x3b7 obj/main.o
                 0x000401d4                _main
-                0x00040485                __Z21prompt_for_mode_indexv
-                0x00040504                __Z25mode_index_to_screen_modea
- .text          0x00040536     0x13b8 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
-                0x00040536                _npf_vpprintf
-                0x00041677                _npf_pprintf
-                0x0004169f                _npf_snprintf
-                0x000416c7                _npf_vsnprintf
-                0x00041774                _vprintf
-                0x000417a4                _printf
-                0x000417c3                _fprintf
-                0x000417e6                _vfprintf
-                0x0004181b                _vsnprintf
-                0x0004187e                _snprintf
-                0x000418a6                _vsprintf
-                0x000418c5                _sprintf
- .text          0x000418ee       0xb7 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
-                0x000418ee                _fputc
-                0x0004197e                _fput_char
- .text          0x000419a5       0x66 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
-                0x000419a5                _vdp_rectangle
- .text          0x00041a0b       0x25 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
-                0x00041a0b                _vdp_cursor_enable
- .text          0x00041a30       0x3a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
-                0x00041a30                _vdp_mode
- .text          0x00041a6a       0x17 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
-                0x00041a6a                _vdp_set_pixel_coordinates
- .text          0x00041a81       0x2a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
-                0x00041a81                _vdp_cursor_tab
- .text          0x00041aab       0x42 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
-                0x00041aab                _vdp_define_colour
- .text          0x00041aed       0x33 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
-                0x00041aed                _vdp_move_to
- .text          0x00041b20       0x54 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
-                0x00041b20                _vdp_get_scr_dims
- .text          0x00041b74        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
-                0x00041b74                _vdp_vdu_init
- .text          0x00041b7d       0x2a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
-                0x00041b7d                _vdp_set_graphics_fg_colour
- .text          0x00041ba7       0x33 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
-                0x00041ba7                _vdp_line_to
- .text          0x00041bda       0x2c /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
-                0x00041bda                _atexit
-                0x00041bda                _on_exit
- .text          0x00041c06       0x19 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
-                0x00041c06                _mos_puts
- .text          0x00041c1f       0x13 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
-                0x00041c1f                _getsysvar_scrwidth
- .text          0x00041c32       0x13 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
-                0x00041c32                _getsysvar_scrheight
- .text          0x00041c45        0xc /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
-                0x00041c45                _mos_sysvars
- .text          0x00041c51       0x18 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
-                0x00041c51                _mos_fputc
- .text          0x00041c69        0xb /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
-                0x00041c69                __lcmpzero
- .text          0x00041c74        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
-                0x00041c74                __lneg
- .text          0x00041c81        0xa /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
-                0x00041c81                __ldivu
- .text          0x00041c8b       0x26 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
-                0x00041c8b                __sshl
-                0x00041c8b                __ishl
- .text          0x00041cb1       0x1d /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
-                0x00041cb1                __fcmp
- .text          0x00041cce        0x1 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
-                0x00041cce                __indcallhl
- .text          0x00041ccf       0x1b /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
-                0x00041ccf                __lxor
-                0x00041cd3                __ixor
- .text          0x00041cea       0x1c /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
-                0x00041cea                __land
-                0x00041cef                __iand
-                0x00041cf0                __iand.hijack_land
- .text          0x00041d06        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
-                0x00041d06                __sshru
- .text          0x00041d13        0xb /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
-                0x00041d13                __frameset0
- .text          0x00041d1e       0x10 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
-                0x00041d1e                __lshru
- .text          0x00041d2e        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
-                0x00041d2e                __lcmpu
- .text          0x00041d36       0x41 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
-                0x00041d36                __ishru
-                0x00041d3b                __ishrs
- .text          0x00041d77        0x7 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
-                0x00041d77                _inchar
- .text          0x00041d7e        0xa /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
-                0x00041d7e                __bshru
- .text          0x00041d88       0x1b /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
-                0x00041d88                __lshrs
-                0x00041d94                __lshrs.hijack_lshru
- .text          0x00041da3        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
-                0x00041da3                __lshl
- .text          0x00041db0        0xe /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
-                0x00041db0                __frameset
- .text          0x00041dbe        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
-                0x00041dbe                __sdivu
- .text          0x00041dc6       0x5c /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
-                0x00041dc6                __lmuls
-                0x00041dc6                __lmulu
- .text          0x00041e22        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
-                0x00041e22                __sand
- .text          0x00041e2b        0xf /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
-                0x00041e2b                __setflag
- .text          0x00041e3a        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
-                0x00041e3a                __lcmps
- .text          0x00041e47       0x10 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
-                0x00041e47                __sdvrmu
- .text          0x00041e57        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
-                0x00041e57                __idivu
- .text          0x00041e5f        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
-                0x00041e5f                __ladd
- .text          0x00041e65       0x30 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
-                0x00041e65                __imuls
-                0x00041e65                __imulu
- .text          0x00041e95       0x2f /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
-                0x00041e95                __ldvrmu
- .text          0x00041ec4        0x7 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
-                0x00041ec4                _outchar
- .text          0x00041ecb       0x9f /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
-                0x00041ecb                _malloc
- .text          0x00041f6a       0xbd /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
-                0x00041f6a                _free
- .text          0x00042027       0x2f /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
-                0x00042027                _putchar
- .text          0x00042056       0x22 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
-                0x00042056                _sbrk
- .text          0x00042078       0x2c /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
-                0x00042078                _puts
- .text          0x000420a4       0x17 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
-                0x000420a4                _vdp_getKeyCode
- .text          0x000420bb       0x52 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
-                0x000420bb                __stdio_init
- .text          0x0004210d       0x18 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
-                0x0004210d                __idvrmu
-                0x00042111                __idvrmu.hijack_a_iters_ude_dividend
+                0x000404d0                __Z21prompt_for_mode_indexv
+                0x00040559                __Z25mode_index_to_screen_modea
+ .text          0x0004058b     0x13b8 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
+                0x0004058b                _npf_vpprintf
+                0x000416cc                _npf_pprintf
+                0x000416f4                _npf_snprintf
+                0x0004171c                _npf_vsnprintf
+                0x000417c9                _vprintf
+                0x000417f9                _printf
+                0x00041818                _fprintf
+                0x0004183b                _vfprintf
+                0x00041870                _vsnprintf
+                0x000418d3                _snprintf
+                0x000418fb                _vsprintf
+                0x0004191a                _sprintf
+ .text          0x00041943       0xb7 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
+                0x00041943                _fputc
+                0x000419d3                _fput_char
+ .text          0x000419fa       0x66 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
+                0x000419fa                _vdp_rectangle
+ .text          0x00041a60       0x25 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
+                0x00041a60                _vdp_cursor_enable
+ .text          0x00041a85       0x3a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
+                0x00041a85                _vdp_mode
+ .text          0x00041abf       0x17 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
+                0x00041abf                _vdp_set_pixel_coordinates
+ .text          0x00041ad6       0x2a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
+                0x00041ad6                _vdp_cursor_tab
+ .text          0x00041b00       0x42 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
+                0x00041b00                _vdp_define_colour
+ .text          0x00041b42       0x23 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_text_colour.o)
+                0x00041b42                _vdp_set_text_colour
+ .text          0x00041b65       0x33 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
+                0x00041b65                _vdp_move_to
+ .text          0x00041b98       0x54 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
+                0x00041b98                _vdp_get_scr_dims
+ .text          0x00041bec        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
+                0x00041bec                _vdp_vdu_init
+ .text          0x00041bf5       0x2a /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
+                0x00041bf5                _vdp_set_graphics_fg_colour
+ .text          0x00041c1f       0x33 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
+                0x00041c1f                _vdp_line_to
+ .text          0x00041c52       0x2c /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+                0x00041c52                _atexit
+                0x00041c52                _on_exit
+ .text          0x00041c7e       0x19 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
+                0x00041c7e                _mos_puts
+ .text          0x00041c97       0x13 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
+                0x00041c97                _getsysvar_scrwidth
+ .text          0x00041caa       0x13 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
+                0x00041caa                _getsysvar_scrheight
+ .text          0x00041cbd        0xc /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
+                0x00041cbd                _mos_sysvars
+ .text          0x00041cc9       0x18 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
+                0x00041cc9                _mos_fputc
+ .text          0x00041ce1        0xb /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
+                0x00041ce1                __lcmpzero
+ .text          0x00041cec        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
+                0x00041cec                __lneg
+ .text          0x00041cf9        0xa /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
+                0x00041cf9                __ldivu
+ .text          0x00041d03       0x26 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
+                0x00041d03                __sshl
+                0x00041d03                __ishl
+ .text          0x00041d29       0x1d /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
+                0x00041d29                __fcmp
+ .text          0x00041d46        0x1 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
+                0x00041d46                __indcallhl
+ .text          0x00041d47       0x1b /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
+                0x00041d47                __lxor
+                0x00041d4b                __ixor
+ .text          0x00041d62       0x1c /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
+                0x00041d62                __land
+                0x00041d67                __iand
+                0x00041d68                __iand.hijack_land
+ .text          0x00041d7e        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
+                0x00041d7e                __sshru
+ .text          0x00041d8b        0xb /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
+                0x00041d8b                __frameset0
+ .text          0x00041d96       0x10 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
+                0x00041d96                __lshru
+ .text          0x00041da6        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
+                0x00041da6                __lcmpu
+ .text          0x00041dae       0x41 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
+                0x00041dae                __ishru
+                0x00041db3                __ishrs
+ .text          0x00041def        0x7 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
+                0x00041def                _inchar
+ .text          0x00041df6        0xa /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
+                0x00041df6                __bshru
+ .text          0x00041e00       0x1b /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
+                0x00041e00                __lshrs
+                0x00041e0c                __lshrs.hijack_lshru
+ .text          0x00041e1b        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
+                0x00041e1b                __lshl
+ .text          0x00041e28        0xe /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
+                0x00041e28                __frameset
+ .text          0x00041e36        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
+                0x00041e36                __sdivu
+ .text          0x00041e3e       0x5c /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
+                0x00041e3e                __lmuls
+                0x00041e3e                __lmulu
+ .text          0x00041e9a        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
+                0x00041e9a                __sand
+ .text          0x00041ea3        0xf /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
+                0x00041ea3                __setflag
+ .text          0x00041eb2        0xd /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
+                0x00041eb2                __lcmps
+ .text          0x00041ebf       0x10 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
+                0x00041ebf                __sdvrmu
+ .text          0x00041ecf        0x8 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
+                0x00041ecf                __idivu
+ .text          0x00041ed7        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
+                0x00041ed7                __ladd
+ .text          0x00041edd       0x30 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
+                0x00041edd                __imuls
+                0x00041edd                __imulu
+ .text          0x00041f0d       0x2f /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
+                0x00041f0d                __ldvrmu
+ .text          0x00041f3c        0x7 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
+                0x00041f3c                _outchar
+ .text          0x00041f43       0x9f /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
+                0x00041f43                _malloc
+ .text          0x00041fe2       0xbd /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
+                0x00041fe2                _free
+ .text          0x0004209f       0x2f /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
+                0x0004209f                _putchar
+ .text          0x000420ce       0x22 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
+                0x000420ce                _sbrk
+ .text          0x000420f0       0x2c /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
+                0x000420f0                _puts
+ .text          0x0004211c       0x17 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
+                0x0004211c                _vdp_getKeyCode
+ .text          0x00042133       0x52 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
+                0x00042133                __stdio_init
+ .text          0x00042185       0x18 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
+                0x00042185                __idvrmu
+                0x00042189                __idvrmu.hijack_a_iters_ude_dividend
 
-.init_array     0x00042125        0x0
+.init_array     0x0004219d        0x0
  *(.init_array)
- .init_array    0x00042125        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .init_array    0x0004219d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
 
-.ctors          0x00042125        0x0
+.ctors          0x0004219d        0x0
  *(.ctors)
- .ctors         0x00042125        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .ctors         0x0004219d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
 
-.dtors          0x00042125        0x0
+.dtors          0x0004219d        0x0
  *(.dtors)
- .dtors         0x00042125        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .dtors         0x0004219d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
 
-.comment        0x00000000      0x7cd
+.comment        0x00000000      0x844
  .comment       0x00000000       0x77 obj/main.o
  .comment       0x00000077       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
  .comment       0x000000ee       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
@@ -307,163 +311,166 @@ Linker script and memory map
  .comment       0x000002ca       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
  .comment       0x00000341       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
  .comment       0x000003b8       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
- .comment       0x0000042f       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
- .comment       0x000004a6       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
- .comment       0x0000051d       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
- .comment       0x00000594       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
- .comment       0x0000060b       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
- .comment       0x00000682       0x6a /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
- .comment       0x000006ec       0x6a /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
- .comment       0x00000756       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
+ .comment       0x0000042f       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_text_colour.o)
+ .comment       0x000004a6       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
+ .comment       0x0000051d       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
+ .comment       0x00000594       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
+ .comment       0x0000060b       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
+ .comment       0x00000682       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
+ .comment       0x000006f9       0x6a /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
+ .comment       0x00000763       0x6a /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
+ .comment       0x000007cd       0x77 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
 
-.fini_array     0x00042125        0x0
+.fini_array     0x0004219d        0x0
  *(.fini_array)
- .fini_array    0x00042125        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .fini_array    0x0004219d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
 
-.rodata         0x00042125      0x256
+.rodata         0x0004219d      0x280
  *(.rodata)
- .rodata        0x00042125      0x196 obj/main.o
- .rodata        0x000422bb       0xab /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
- .rodata        0x00042366        0xc /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
- .rodata        0x00042372        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
-                0x00042372                ___null_literal_str
-                0x00042379                ___end_of_line_str
+ .rodata        0x0004219d      0x1c0 obj/main.o
+ .rodata        0x0004235d       0xab /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
+ .rodata        0x00042408        0xc /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .rodata        0x00042414        0x9 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
+                0x00042414                ___null_literal_str
+                0x0004241b                ___end_of_line_str
 
-.data           0x0004237b       0x6d
+.data           0x0004241d       0x6f
  *(.data)
- .data          0x0004237b        0x1 obj/main.o
-                0x0004237b                _screen_mode
- .data          0x0004237c        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
- .data          0x0004237c        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
- .data          0x0004237c        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
- .data          0x0004237c        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
- .data          0x0004237f        0x2 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
- .data          0x00042381        0x4 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
- .data          0x00042385        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
- .data          0x00042388        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
- .data          0x0004238e        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
- .data          0x00042394        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
- .data          0x00042397        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
- .data          0x00042397        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
- .data          0x0004239a        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
- .data          0x000423a0       0x36 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
-                0x000423d3                _exit.sp
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
- .data          0x000423d6        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
- .data          0x000423d6        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
-                0x000423d6                __sbrkbase
- .data          0x000423d9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
- .data          0x000423d9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
- .data          0x000423d9        0xf /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
-                0x000423d9                _stdin
-                0x000423de                _stdout
-                0x000423e3                _stderr
- .data          0x000423e8        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
+ .data          0x0004241d        0x1 obj/main.o
+                0x0004241d                _screen_mode
+ .data          0x0004241e        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
+ .data          0x0004241e        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
+ .data          0x0004241e        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
+ .data          0x0004241e        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
+ .data          0x00042421        0x2 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
+ .data          0x00042423        0x4 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
+ .data          0x00042427        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
+ .data          0x0004242a        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
+ .data          0x00042430        0x2 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_text_colour.o)
+ .data          0x00042432        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
+ .data          0x00042438        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
+ .data          0x0004243b        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
+ .data          0x0004243b        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
+ .data          0x0004243e        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
+ .data          0x00042444       0x36 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+                0x00042477                _exit.sp
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
+ .data          0x0004247a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
+ .data          0x0004247a        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
+                0x0004247a                __sbrkbase
+ .data          0x0004247d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
+ .data          0x0004247d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
+ .data          0x0004247d        0xf /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
+                0x0004247d                _stdin
+                0x00042482                _stdout
+                0x00042487                _stderr
+ .data          0x0004248c        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
 
-.bss            0x000423e8       0x32
-                0x000423e8                        bss_start = .
+.bss            0x0004248c       0x32
+                0x0004248c                        bss_start = .
  *(.bss .bss*)
- .bss           0x000423e8        0x1 obj/main.o
-                0x000423e8                _mode_index
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
- .bss           0x000423e9        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
- .bss           0x000423e9        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
-                0x000423e9                _sys_vars
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
- .bss           0x000423ec        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
- .bss           0x000423ec        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
-                0x000423ec                __alloc_base
- .bss           0x000423f2        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
- .bss           0x000423f2        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
- .bss           0x000423f2        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
- .bss           0x000423f2        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
- .bss           0x000423f2        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
- .bss           0x000423f2       0x28 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
-                0x000423f2                __file_streams
- .bss           0x0004241a        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
-                0x0004241a                        bss_end = .
+ .bss           0x0004248c        0x1 obj/main.o
+                0x0004248c                _mode_index
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(nanoprintf.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fputc.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_rectangle.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_enable.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_mode.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_pixel_coordinates.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_cursor_tab.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_define_colour.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_text_colour.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_move_to.o)
+ .bss           0x0004248d        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_get_scr_dims.o)
+ .bss           0x0004248d        0x3 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_vdu_init.o)
+                0x0004248d                _sys_vars
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_set_graphics_fg_colour.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_line_to.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(crt0.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_puts.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrwidth.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_getsysvar_scrheight.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_sysvars.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(mos_fputc.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpzero.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lneg.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldivu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishl.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(fpcmp.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(indcallhl.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(xor.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(and.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sshru.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset0.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshru.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmpu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ishrs.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(inchar.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(bshru.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshrs.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lshl.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(frameset.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdivu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lmulu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sand.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(setflag.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(lcmps.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sdvrmu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idivu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ladd.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(imulu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(ldvrmu.o)
+ .bss           0x00042490        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(outchar.o)
+ .bss           0x00042490        0x6 /home/bb/main/dev/agon/agondev/lib/libagon.a(malloc.c.o)
+                0x00042490                __alloc_base
+ .bss           0x00042496        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(free.c.o)
+ .bss           0x00042496        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(putchar.o)
+ .bss           0x00042496        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(sbrk.o)
+ .bss           0x00042496        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(puts.o)
+ .bss           0x00042496        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(vdp_getkeycode.o)
+ .bss           0x00042496       0x28 /home/bb/main/dev/agon/agondev/lib/libagon.a(files.o)
+                0x00042496                __file_streams
+ .bss           0x000424be        0x0 /home/bb/main/dev/agon/agondev/lib/libagon.a(idvrmu.o)
+                0x000424be                        bss_end = .
                 0x000b0000                        __stack = (RAM_START + RAM_SIZE)
-                0x000423e8                        ___low_bss = bss_start
+                0x0004248c                        ___low_bss = bss_start
                 0x00000032                        ___len_bss = SIZEOF (.bss)
-                0x0004241a                        ___heapbot = bss_end
+                0x000424be                        ___heapbot = bss_end
                 0x000b0000                        ___heaptop = (RAM_START + RAM_SIZE)
                 0x00000001                        ___run_clearbss = (___len_bss > 0x0)
                 0x00000000                        ___init_array_count = (SIZEOF (.init_array) / 0x3)
@@ -480,10 +487,10 @@ Linker script and memory map
                 0x00000100                        ___fini_count_a = ((((___fini_count - 0x1) >> 0x10) & 0xff) + 0x1)
                 0x00000100                        ___fini_count_b = (((___fini_count - 0x1) & 0xff) + 0x1)
                 0x00000100                        ___fini_count_c = ((((___fini_count - 0x1) >> 0x8) & 0xff) + 0x1)
-                0x00042125                        ___init_array_functions = (SIZEOF (.init_array) + ADDR (.init_array))
-                0x00042125                        ___init_ctors_functions = (SIZEOF (.ctors) + ADDR (.ctors))
-                0x00042125                        ___fini_dtors_functions = (SIZEOF (.dtors) + ADDR (.dtors))
-                0x00042125                        ___fini_array_functions = (SIZEOF (.fini_array) + ADDR (.fini_array))
+                0x0004219d                        ___init_array_functions = (SIZEOF (.init_array) + ADDR (.init_array))
+                0x0004219d                        ___init_ctors_functions = (SIZEOF (.ctors) + ADDR (.ctors))
+                0x0004219d                        ___fini_dtors_functions = (SIZEOF (.dtors) + ADDR (.dtors))
+                0x0004219d                        ___fini_array_functions = (SIZEOF (.fini_array) + ADDR (.fini_array))
 LOAD obj/main.o
 LOAD /home/bb/main/dev/agon/agondev/lib/libagon.a
 OUTPUT(bin/screentest.noname.bin binary)
